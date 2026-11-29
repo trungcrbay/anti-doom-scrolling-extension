@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Cuộn có chừng mực",
+  "version": "1.0.0",
+  "description": "Chặn doomscrolling: cuộn liên tục quá lâu trên mạng xã hội, extension sẽ nhắc bạn nghỉ một nhịp.",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "Cuộn có chừng mực" },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+}
