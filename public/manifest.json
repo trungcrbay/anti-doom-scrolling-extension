@@ -1,10 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "Cuộn có chừng mực",
+  "name": "Anti Doom Scroller",
   "version": "1.0.0",
   "description": "Chặn doomscrolling: cuộn liên tục quá lâu trên mạng xã hội, extension sẽ nhắc bạn nghỉ một nhịp.",
   "permissions": ["storage"],
-  "action": { "default_popup": "popup.html", "default_title": "Cuộn có chừng mực" },
+  "action": { "default_popup": "popup.html", "default_title": "Anti Doom Scroller" },
   "content_scripts": [
     {
       "matches": ["http://*/*", "https://*/*"],

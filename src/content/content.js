@@ -153,7 +153,7 @@
     root.innerHTML = `
       <style>
         .pill{display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;
-          background:#0e2a33;color:#e7f0ee;font:600 15px/1 system-ui,'Segoe UI',sans-serif;
+          background:#0e2a33;color:#e7f0ee;font:600 15px/1 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
           font-variant-numeric:tabular-nums;box-shadow:0 2px 10px rgba(0,0,0,.3);opacity:.9}
         .pill.warn{background:#7a2e2e}
         .dot{width:9px;height:9px;border-radius:50%;background:#5d7a80}
@@ -219,9 +219,9 @@
       <style>
         .wrap{position:fixed;inset:0;display:grid;place-items:center;text-align:center;padding:24px;
           background:radial-gradient(circle at 50% 40%,#1d4a55,#0e2a33 70%);color:#e7f0ee;
-          font:16px/1.5 system-ui,'Segoe UI',sans-serif}
+          font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
         .box{max-width:420px;display:grid;gap:18px;justify-items:center}
-        h2{margin:0;font:600 32px/1.2 'Iowan Old Style',Georgia,serif}
+        h2{margin:0;font:600 28px/1.2 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
         p{margin:0;color:#b9d2cf}
         .orb{width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 35%30%,#8fd0d3,#2f7f86);
           animation:breathe 8s ease-in-out infinite;display:grid;place-items:center;color:#0e2a33;font-weight:600}

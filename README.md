@@ -1,4 +1,4 @@
-# Cuộn có chừng mực (Chrome extension, React + Vite)
+# Anti Doom Scroller (Chrome extension, React + Vite)
 
     npm install
     npm run build        # hoặc: npm run dev (build + watch)

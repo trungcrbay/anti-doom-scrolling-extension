@@ -25,7 +25,7 @@ const enDur = (s) => {
 
 export const STRINGS = {
   vi: {
-    title: "Cuộn có chừng mực",
+    title: "Anti Doom Scroller",
     toggle: "Bật/tắt",
     lead: (sec) => (
       <>
